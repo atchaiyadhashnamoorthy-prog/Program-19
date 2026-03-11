@@ -1,0 +1,10 @@
+class Solution:
+    def search(self, arr, x):
+        # Iterate through the array using its length
+        for i in range(len(arr)):
+            # Check if the current element matches x
+            if arr[i] == x:
+                return i # Return the index of the first occurrence
+        
+        # If the loop finishes without returning, x is not present
+        return -1
